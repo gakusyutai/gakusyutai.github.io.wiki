@@ -31,3 +31,4 @@ Welcome to the website wiki!
 # 進め方
 * 担当を決めたら、issueを立てる
 * issue内でメッセージによる相談が可能
+* pull request を投げられるようにする？
