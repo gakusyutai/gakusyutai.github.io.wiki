@@ -5,6 +5,7 @@ Welcome to the website wiki!
 * URL 変更に伴うお知らせ？
 * ホームページをGoogle Search Console, Search Mapに登録する
 * サーバーレンタル
+* レスポンシブデザイン対応
 
 # 取組中
 * 隊員紹介ページ
