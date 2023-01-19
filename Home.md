@@ -3,7 +3,6 @@ Welcome to the website wiki!
 
 # ToDoリスト
 * URL 変更に伴うお知らせ？
-* 検索にヒットするための戦略
 * ホームページをGoogle Search Console, Search Mapに登録する
 * サーバーレンタル
 
@@ -11,6 +10,7 @@ Welcome to the website wiki!
 * 隊員紹介ページ
 * 記事リンクのデザイン（活動実績やブログ等にも流用する？）
 * 楽習隊タイトルにホームのリンク埋め込み
+* 検索にヒットさせやすくするための戦略
 * フッターにSNSアイコンを貼り付け、直リンクを埋める
 
 # 完了
