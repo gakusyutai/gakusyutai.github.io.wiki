@@ -2,7 +2,7 @@ Welcome to the website wiki!
 最終更新12/22 
 
 # ToDoリスト
-* もともとのページには新しいページへのリンクを貼っておく（そのうちお知らせが必要か？）
+* URL 変更に伴うお知らせ？
 * 検索にヒットするための戦略
 * ホームページをGoogle Search Console, Search Mapに登録する
 * サーバーレンタル
