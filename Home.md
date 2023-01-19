@@ -17,6 +17,7 @@ Welcome to the website wiki!
 * ヘッダーデザインの変更（10/31）
 * タブをクリックしても紫色にならないように（11月）
 * URLの変更（12/21）
+* 旧リンクから新リンクへの redirect 設定（1/19）
 
 # タブの変更 
 ### 11個のタブから6個に集約する予定
@@ -31,4 +32,4 @@ Welcome to the website wiki!
 # 進め方
 * 担当を決めたら、issueを立てる
 * issue内でメッセージによる相談が可能
-* pull request を投げられるようにする？
+* pull request を投げ、承認
