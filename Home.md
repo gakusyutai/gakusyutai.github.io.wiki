@@ -1,5 +1,5 @@
 Welcome to the website wiki!
-最終更新12/22 
+最終更新1/19
 
 # ToDoリスト
 * URL 変更に伴うお知らせ？
